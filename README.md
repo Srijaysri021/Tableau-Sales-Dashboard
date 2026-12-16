@@ -5,6 +5,11 @@
   <img src="https://img.shields.io/badge/TABLEAU-Analytics-E97627?style=for-the-badge&logo=tableau"/>
   <img src="https://img.shields.io/badge/DATA-VISUALIZATION-7C3AED?style=for-the-badge"/>
 </p>
+<p align="center">
+  <a href="https://public.tableau.com/app/profile/srijay.sri/viz/SridharSalesDashboard/Dashboard1#1">
+    <img src="https://img.shields.io/badge/TABLEAU-VIEW%20LIVE%20DASHBOARD-7C3AED?style=for-the-badge&logo=tableau"/>
+  </a>
+</p>
 
 ## 01 | Project Overview
 
